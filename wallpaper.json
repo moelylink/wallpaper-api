@@ -1,13 +1,5 @@
 [
   {
-    "artist": "77690142",
-    "category": "Pixiv",
-    "id": "151990677",
-    "original": "https://i.moely.link/img-original/img/2026/11/12/23/29/30/151990677_p0.png",
-    "user": "HumanC",
-    "date": "20261217"
-  },
-  {
     "artist": "45015081",
     "category": "Pixiv",
     "id": "147674355",
@@ -118,5 +110,13 @@
     "original": "https://t.moely.link/media/GoFe0enbgAA47ca.jpg?format=jpg&name=large",
     "user": "角間ある",
     "date": "20261231"
+  },
+  {
+    "artist": "882261202923016192",
+    "category": "Twitter",
+    "id": "1878503495864926392",
+    "original": "https://t.moely.link/media/GhHI-JwaMAA3ul9.jpg?format=jpg&name=large",
+    "user": "모래늑대🐺",
+    "date": "20270101"
   }
 ]
