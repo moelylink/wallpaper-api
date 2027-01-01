@@ -1,13 +1,5 @@
 [
   {
-    "artist": "6049901",
-    "category": "Pixiv",
-    "id": "128409503",
-    "original": "https://i.moely.link/img-original/img/2025/03/20/14/55/32/128409503_p0.jpg",
-    "user": "鬼针草",
-    "date": "20261224"
-  },
-  {
     "artist": "1837612444501381120",
     "category": "Twitter",
     "id": "1979324116567232879",
@@ -118,5 +110,13 @@
     "original": "https://i.moely.link/img-original/img/2025/07/04/12/23/25/132288867_p0.png",
     "user": "pport",
     "date": "20270107"
+  },
+  {
+    "artist": "8418321",
+    "category": "Pixiv",
+    "id": "135423818",
+    "original": "https://i.moely.link/img-original/img/2025/09/23/00/24/26/135423818_p0.png",
+    "user": "コマ",
+    "date": "20270108"
   }
 ]
